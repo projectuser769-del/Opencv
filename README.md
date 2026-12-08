@@ -77,10 +77,6 @@ See [Installation Guide](docs/INSTALLATION.md).
 
 See [Command Reference](COMMANDS.md).
 
-## Roadmap
-
-See [Development Roadmap](docs/ROADMAP.md).
-
 ## Privacy
 
 The current prototype processes camera frames locally. Training datasets and model files are stored locally and should not be uploaded publicly without reviewing them.
